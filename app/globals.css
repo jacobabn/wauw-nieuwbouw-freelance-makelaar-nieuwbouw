@@ -1,0 +1,224 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Crimson+Pro:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-background text-text font-body;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  @apply font-heading text-primary font-bold;
+}
+
+a {
+  @apply text-primary underline transition-colors duration-200;
+}
+
+a:hover {
+  @apply text-accent;
+}
+
+a:focus-visible {
+  @apply outline-none ring-2 ring-accent ring-offset-2 rounded;
+}
+
+button {
+  @apply transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2;
+}
+
+button:focus-visible {
+  @apply ring-accent;
+}
+
+input, textarea, select {
+  @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 rounded;
+}
+
+/* Keyframes */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Animation utility classes */
+.animate-fade-in {
+  animation: fadeIn 0.6s ease-out forwards;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.5s ease-out forwards;
+}
+
+.animate-scale-in {
+  animation: scaleIn 0.4s ease-out forwards;
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.7s ease-out forwards;
+}
+
+/* Animation delays */
+.delay-100 {
+  animation-delay: 100ms;
+}
+
+.delay-200 {
+  animation-delay: 200ms;
+}
+
+.delay-300 {
+  animation-delay: 300ms;
+}
+
+.delay-400 {
+  animation-delay: 400ms;
+}
+
+.delay-500 {
+  animation-delay: 500ms;
+}
+
+/* Hover lift effect */
+.hover-lift {
+  @apply transition-all duration-300;
+}
+
+.hover-lift:hover {
+  @apply transform -translate-y-1 shadow-lg;
+}
+
+/* Scrollbar hide */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Base card styles */
+.card-base {
+  @apply bg-white rounded-lg border border-primary/10 transition-all duration-300;
+}
+
+/* Button variants */
+.btn-primary {
+  @apply bg-primary text-on-primary px-6 py-3 rounded-lg font-heading font-semibold hover:bg-primary/90 active:bg-primary/95;
+}
+
+.btn-secondary {
+  @apply bg-secondary text-on-secondary px-6 py-3 rounded-lg font-heading font-semibold hover:bg-secondary/90 active:bg-secondary/95;
+}
+
+.btn-ghost {
+  @apply border-2 border-primary text-primary px-6 py-3 rounded-lg font-heading font-semibold hover:bg-primary/5 active:bg-primary/10;
+}
+
+.btn-accent {
+  @apply bg-accent text-white px-6 py-3 rounded-lg font-heading font-semibold hover:bg-accent/90 active:bg-accent/95;
+}
+
+/* Link hover underline effect */
+.link-underline {
+  @apply relative inline-block;
+}
+
+.link-underline::after {
+  @apply absolute bottom-0 left-0 w-0 h-0.5 bg-accent transition-all duration-300;
+  content: '';
+}
+
+.link-underline:hover::after {
+  @apply w-full;
+}
+
+/* Section spacing */
+.section-spacing {
+  @apply py-12 sm:py-16 md:py-24;
+}
+
+/* Container with max-width and padding */
+.container-custom {
+  @apply w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+/* Masonry grid for cards */
+.masonry-grid {
+  @apply columns-1 sm:columns-2 lg:columns-3 gap-6;
+}
+
+.masonry-item {
+  @apply break-inside-avoid mb-6;
+}
+
+/* Gradient overlay for hero images */
+.hero-overlay {
+  @apply absolute inset-0 bg-gradient-to-r from-primary/80 via-primary/40 to-primary/10;
+}
+
+/* Text selection color */
+::selection {
+  @apply bg-secondary text-on-secondary;
+}
+
+/* Placeholder styling */
+::placeholder {
+  @apply text-text/50;
+}
+
+/* Accessibility: Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    @apply !animate-none !transition-none;
+  }
+  
+  html {
+    @apply scroll-auto;
+  }
+}

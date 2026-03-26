@@ -1,0 +1,334 @@
+{
+  "company": {
+    "name": "WAUW Nieuwbouw | Freelance Makelaar Nieuwbouw",
+    "city": "Montfoort",
+    "website": "https://www.wauwnieuwbouw.nl/",
+    "phone": "0615072125",
+    "email": "karin@wauwnieuwbouw.nl",
+    "address": "Johan de Ridderlaan 1k, Montfoort",
+    "tagline": "",
+    "openingHours": ""
+  },
+  "design": {
+    "colorScheme": "burgundy-ivory",
+    "colorStyle": "Classic elegant",
+    "colors": {
+      "primary": "#6b1d2a",
+      "secondary": "#92700c",
+      "accent": "#8b3a1e",
+      "background": "#fefcf6",
+      "text": "#3d1c20",
+      "onPrimary": "#ffffff",
+      "onSecondary": "#ffffff"
+    },
+    "layout": "card-grid",
+    "layoutDesc": "Masonry-style cards, floating elements, interactive hover states",
+    "typography": {
+      "id": "manrope-crimson",
+      "style": "Geometric editorial",
+      "heading": "Manrope",
+      "body": "Crimson Pro"
+    }
+  },
+  "seo": {
+    "titleFormat": "{Paginanaam} | WAUW Nieuwbouw — Freelance Makelaar Nieuwbouw Montfoort",
+    "primaryKeywords": [
+      "nieuwbouw makelaar Montfoort",
+      "freelance makelaar nieuwbouw Utrecht",
+      "nieuwbouwwoning kopen Montfoort",
+      "onafhankelijk makelaar nieuwbouw",
+      "nieuwbouwproject begeleiding",
+      "nieuwbouw aankopend makelaar"
+    ],
+    "localKeywords": [
+      "makelaar nieuwbouw regio Utrecht",
+      "nieuwbouw begeleiding Woerden",
+      "nieuwbouw makelaar IJsselstein",
+      "makelaar nieuwbouw Lopik",
+      "nieuwbouw kopen regio Het Groene Hart",
+      "nieuwbouwmakelaar Montfoort en omgeving"
+    ],
+    "contentFocus": "Server-side rendered HTML with correct <html lang='nl'>, complete meta titles and descriptions on every page, proper H1→H6 heading hierarchy with keywords naturally embedded, JSON-LD structured data (LocalBusiness, RealEstateAgent, FAQPage schemas), Open Graph and Twitter Card tags on all pages, XML sitemap, robots.txt, canonical URLs, image alt-text with geo-keywords, internal linking strategy between area pages and project listings, and a blog/kennisbank section for ongoing content marketing targeting informational queries like 'waar moet je op letten bij nieuwbouw kopen' and 'verschil nieuwbouw makelaar en verkoopmakelaar'. Core Web Vitals optimized: LCP under 2.5s via WebP images and preloading hero, CLS zero via defined image dimensions and font-display:swap, FID/INP optimized via minimal JavaScript and no render-blocking resources."
+  },
+  "pages": [
+    {
+      "path": "/",
+      "label": "Home"
+    },
+    {
+      "path": "/over-ons",
+      "label": "Over Ons"
+    },
+    {
+      "path": "/diensten",
+      "label": "Diensten"
+    },
+    {
+      "path": "/werkgebied",
+      "label": "Werkgebied"
+    },
+    {
+      "path": "/contact",
+      "label": "Contact"
+    }
+  ],
+  "buildPlan": {
+    "concept": "A refined, burgundy-and-ivory editorial showcase that positions Karin as the go-to independent new-build specialist in the Utrecht region — using masonry card grids, subtle floating micro-animations, and rich local content to transform a near-invisible Wix site into an SEO powerhouse.",
+    "heroApproach": "Full-viewport hero with a desaturated architectural photograph of a striking new-build development overlaid with a semi-transparent burgundy gradient that fades from left (80% opacity) to right (10% opacity). The company name 'WAUW Nieuwbouw' appears in large geometric display type (Josefin Sans) in ivory, with a concise tagline below: 'Jouw onafhankelijke nieuwbouw makelaar in Montfoort en regio Utrecht'. A floating card element with a soft shadow hovers slightly offset from center, containing a CTA button 'Bekijk nieuwbouwprojecten' and a secondary ghost-button 'Neem vrijblijvend contact op'. On scroll, the background image parallaxes gently while the floating card stays anchored — creating depth without distraction.",
+    "colorUsage": "Burgundy (#722F37) serves as the primary accent: CTA buttons, active navigation underlines, icon accents, and section dividers. A deeper burgundy (#4A1C22) is used for footer and dark section backgrounds. Ivory (#FFFBF5) is the primary page background, giving a warm, premium feel that distinguishes Karin from clinical corporate brokerages. A muted gold (#C4A35A) is introduced sparingly for star ratings, testimonial quote marks, and hover states on cards to add a touch of luxury. Body text uses charcoal (#2D2D2D) for readability, with lighter grey (#6B6B6B) for secondary copy.",
+    "uniqueElements": [
+      "Interactive masonry project grid where each card lifts and reveals a burgundy-tinted overlay with project details (price range, location, status) on hover — cards have slightly randomized border-radius corners for an organic, editorial feel",
+      "A 'Nieuwbouw Routekaart' — an animated horizontal timeline/stepper component showing the 7 steps of buying a new-build home with Karin, using floating numbered circles connected by a dashed line that draws itself on scroll into view",
+      "A regional expertise map: a stylized SVG illustration of the Utrecht region (Montfoort, Woerden, IJsselstein, Lopik highlighted) with interactive hotspots that, when clicked, expand a small card showing available projects and local knowledge for that area — doubling as a powerful local SEO content module"
+    ]
+  },
+  "images": {
+    "total": 38,
+    "photos": 20,
+    "icons": 18,
+    "files": [
+      {
+        "path": "/images/moderne-veranda-0.avif",
+        "alt": "Moderne veranda",
+        "size": 1535,
+        "use": "general"
+      },
+      {
+        "path": "/images/plan-1.avif",
+        "alt": "plan",
+        "size": 1327,
+        "use": "general"
+      },
+      {
+        "path": "/images/original-on-transparent-png-2.avif",
+        "alt": "Original on Transparent.png",
+        "size": 16811,
+        "use": "general"
+      },
+      {
+        "path": "/images/sleutel-in-het-slot-3.avif",
+        "alt": "Sleutel in het slot",
+        "size": 658,
+        "use": "general"
+      },
+      {
+        "path": "/images/og-image-4.jpg",
+        "alt": "og:image",
+        "size": 220298,
+        "use": "general"
+      },
+      {
+        "path": "/images/favicon-5.ico",
+        "alt": "favicon",
+        "size": 1150,
+        "use": "general"
+      },
+      {
+        "path": "/images/homepage-6.png",
+        "alt": "",
+        "size": 1341055,
+        "use": "general"
+      },
+      {
+        "path": "/images/about-7.avif",
+        "alt": "",
+        "size": 6192,
+        "use": "general"
+      },
+      {
+        "path": "/images/img-6759-jpg-8.avif",
+        "alt": "IMG_6759.jpg",
+        "size": 1791,
+        "use": "general"
+      },
+      {
+        "path": "/images/facebook-9.avif",
+        "alt": "Facebook",
+        "size": 594,
+        "use": "general"
+      },
+      {
+        "path": "/images/linkedin-10.avif",
+        "alt": "LinkedIn",
+        "size": 661,
+        "use": "general"
+      },
+      {
+        "path": "/images/instagram-11.avif",
+        "alt": "Instagram",
+        "size": 684,
+        "use": "general"
+      },
+      {
+        "path": "/images/original-on-transparent-png-12.avif",
+        "alt": "Original on Transparent.png",
+        "size": 8221,
+        "use": "general"
+      },
+      {
+        "path": "/images/logo-png-13.avif",
+        "alt": "logo.png",
+        "size": 2660,
+        "use": "general"
+      },
+      {
+        "path": "/images/projects-2-14.avif",
+        "alt": "",
+        "size": 13937,
+        "use": "general"
+      },
+      {
+        "path": "/images/projects-2-15.avif",
+        "alt": "",
+        "size": 17513,
+        "use": "general"
+      },
+      {
+        "path": "/images/projects-2-16.avif",
+        "alt": "",
+        "size": 8162,
+        "use": "general"
+      },
+      {
+        "path": "/images/projects-2-17.avif",
+        "alt": "",
+        "size": 15730,
+        "use": "general"
+      },
+      {
+        "path": "/images/projects-2-18.avif",
+        "alt": "",
+        "size": 2013,
+        "use": "general"
+      },
+      {
+        "path": "/images/scherm-afbeelding-2024-04-19-om-16-00-27-19.avif",
+        "alt": "Scherm­afbeelding 2024-04-19 om 16.00.27.png",
+        "size": 1689,
+        "use": "general"
+      },
+      {
+        "path": "/images/nieuwbouw-heerhugowaard-vaanpark-binnent-20.avif",
+        "alt": "nieuwbouw-heerhugowaard-vaanpark-binnentuin-02-2048x1536.jpg",
+        "size": 20570,
+        "use": "general"
+      },
+      {
+        "path": "/images/projects-2-21.avif",
+        "alt": "",
+        "size": 21370,
+        "use": "general"
+      },
+      {
+        "path": "/images/projects-2-22.avif",
+        "alt": "",
+        "size": 9288,
+        "use": "general"
+      },
+      {
+        "path": "/images/projects-2-23.avif",
+        "alt": "",
+        "size": 1822,
+        "use": "general"
+      },
+      {
+        "path": "/images/projects-2-24.avif",
+        "alt": "",
+        "size": 1724,
+        "use": "general"
+      },
+      {
+        "path": "/images/ex-8-vogelvlucht-2048x1536-jpg-25.avif",
+        "alt": "ex-8-vogelvlucht-2048x1536.jpg",
+        "size": 18891,
+        "use": "general"
+      },
+      {
+        "path": "/images/projects-2-26.avif",
+        "alt": "",
+        "size": 18258,
+        "use": "general"
+      },
+      {
+        "path": "/images/projects-2-27.avif",
+        "alt": "",
+        "size": 20515,
+        "use": "general"
+      },
+      {
+        "path": "/images/43510-selector-1-jpg-28.avif",
+        "alt": "43510_Selector 1.jpg",
+        "size": 17490,
+        "use": "general"
+      },
+      {
+        "path": "/images/projects-2-29.avif",
+        "alt": "",
+        "size": 13486,
+        "use": "general"
+      },
+      {
+        "path": "/images/projects-2-30.avif",
+        "alt": "",
+        "size": 17363,
+        "use": "general"
+      },
+      {
+        "path": "/images/582-2160-jpg-31.avif",
+        "alt": "582_2160.jpg",
+        "size": 34973,
+        "use": "general"
+      },
+      {
+        "path": "/images/179-2160-jpg-32.avif",
+        "alt": "179_2160.jpg",
+        "size": 29388,
+        "use": "general"
+      },
+      {
+        "path": "/images/parijsch-2-e1562055833716-jpg-33.avif",
+        "alt": "Parijsch-2-e1562055833716.jpg",
+        "size": 30403,
+        "use": "general"
+      },
+      {
+        "path": "/images/301-2160-jpg-34.avif",
+        "alt": "301_2160.jpg",
+        "size": 34217,
+        "use": "general"
+      },
+      {
+        "path": "/images/069-2160-jpg-35.avif",
+        "alt": "069_2160.jpg",
+        "size": 30712,
+        "use": "general"
+      },
+      {
+        "path": "/images/forteneiland-vooraanzicht-jpg-36.avif",
+        "alt": "Forteneiland-vooraanzicht.jpg",
+        "size": 39188,
+        "use": "general"
+      },
+      {
+        "path": "/images/heijmans-jpg-37.avif",
+        "alt": "heijmans.jpg",
+        "size": 1943,
+        "use": "general"
+      }
+    ]
+  },
+  "content": {
+    "services": [],
+    "testimonials": 0,
+    "stats": 0,
+    "areas": [
+      "Montfoort"
+    ]
+  },
+  "deployment": {
+    "github": "https://github.com/jacobabn/wauw-nieuwbouw-freelance-makelaar-nieuwbouw",
+    "domain": "https://wauw-nieuwbouw-freelance-makelaar-nieuwbouw.abn.company",
+    "builtBy": "A Brand New Company (ABN)",
+    "builtAt": "2026-03-26T01:49:14.431Z"
+  }
+}
