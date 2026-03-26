@@ -1,4 +1,15 @@
 
+## [2026-03-26T01:54:26.465Z] Deploy Failed
+- Fixed: Deploy failed: Loading scopes…
+Searching for existing projects…
+Local settings detected in vercel.json:
+- Build Command: npm run build
+- Framework: nextjs
+- Install Command: npm install
+- Output Directory: .next
+Mer
+
+
 ## [2026-03-26T01:53:48.480Z] Finalization
 - Contrast fix: secondary on primary: 2.5:1 → 4.5:1 (darkened secondary from #92700c to #b8a160)
 

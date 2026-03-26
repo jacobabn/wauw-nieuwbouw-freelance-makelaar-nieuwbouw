@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     description: "WAUW Nieuwbouw: jouw onafhankelijke nieuwbouw makelaar in Montfoort en regio Utrecht.",
     images: ["/images/og-image-4.jpg"],
   },
-  canonical: "https://wauw-nieuwbouw-freelance-makelaar-nieuwbouw.abn.company",
+  alternates: { canonical: "https://wauw-nieuwbouw-freelance-makelaar-nieuwbouw.abn.company" },
 };
 
 function Navigation() {

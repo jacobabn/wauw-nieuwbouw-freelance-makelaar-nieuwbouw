@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Crimson+Pro:wght@300;400;500;600&display=swap');
+
 
 @tailwind base;
 @tailwind components;
@@ -222,3 +222,6 @@ input, textarea, select {
     @apply scroll-auto;
   }
 }
+/* FORCED: No underlines on nav, footer, buttons */
+nav a, nav a:hover, footer a, footer a:hover, header a, header a:hover,
+.btn, .btn:hover, a[class*="btn"], a[class*="btn"]:hover { text-decoration: none !important; }
